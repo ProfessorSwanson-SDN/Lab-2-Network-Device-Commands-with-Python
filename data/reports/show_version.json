@@ -1,0 +1,28 @@
+[
+    {
+        "software_image": "CAT9K_IOSXE",
+        "version": "17.15.1",
+        "release": "fc4",
+        "rommon": "IOS-XE",
+        "hostname": "CAT9k_AO",
+        "uptime": "1 day, 3 hours, 19 minutes",
+        "uptime_years": "",
+        "uptime_weeks": "",
+        "uptime_days": "1",
+        "uptime_hours": "3",
+        "uptime_minutes": "19",
+        "reload_reason": "Reload Command",
+        "running_image": "packages.conf",
+        "hardware": [
+            "C9KV-UADP-8P"
+        ],
+        "serial": [
+            "98DVJUONW1X"
+        ],
+        "config_register": "0x2102",
+        "mac_address": [
+            "00:50:56:bf:65:59"
+        ],
+        "restarted": ""
+    }
+]

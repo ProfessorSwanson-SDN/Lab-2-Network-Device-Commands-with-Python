@@ -1,0 +1,7 @@
+NAME: "Switch 1", DESCR: "Catalyst 9000 UADP 8 Port Virtual Switch"
+PID: C9KV-UADP-8P      , VID: V01  , SN: 98DVJUONW1X
+
+NAME: "Switch 1", DESCR: "Catalyst 9000 UADP 8 Port Virtual Switch"
+PID: C9KV-UADP-8P      , VID: V01  , SN: 98DVJUONW1X
+
+

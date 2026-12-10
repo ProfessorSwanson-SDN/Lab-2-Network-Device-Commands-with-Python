@@ -1,0 +1,20 @@
+Interface              IP-Address      OK? Method Status                Protocol
+Vlan1                  unassigned      YES NVRAM  up                    up      
+Vlan10                 192.168.42.1    YES manual up                    up      
+Vlan20                 192.168.20.1    YES manual down                  down    
+GigabitEthernet0/0     10.10.20.66     YES NVRAM  up                    up      
+GigabitEthernet1/0/1   192.168.10.1    YES manual up                    up      
+GigabitEthernet1/0/2   unassigned      YES unset  up                    up      
+GigabitEthernet1/0/3   unassigned      YES unset  administratively down down    
+GigabitEthernet1/0/4   unassigned      YES unset  administratively down down    
+GigabitEthernet1/0/5   unassigned      YES unset  administratively down down    
+GigabitEthernet1/0/6   unassigned      YES unset  administratively down down    
+GigabitEthernet1/0/7   unassigned      YES unset  up                    up      
+GigabitEthernet1/0/8   unassigned      YES unset  administratively down down    
+Loopback10             10.1.1.1        YES manual up                    up      
+Loopback11             unassigned      YES unset  up                    up      
+Loopback38             unassigned      YES unset  up                    up      
+Loopback381            10.38.1.1       YES other  up                    up      
+Loopback900            10.90.1.1       YES other  up                    up      
+Loopback2611           10.26.11.1      YES other  up                    up      
+Loopback2613           10.26.13.1      YES other  up                    up      

@@ -1,0 +1,116 @@
+[
+    {
+        "interface": "Vlan1",
+        "ip_address": "unassigned",
+        "status": "up",
+        "proto": "up"
+    },
+    {
+        "interface": "Vlan10",
+        "ip_address": "192.168.42.1",
+        "status": "up",
+        "proto": "up"
+    },
+    {
+        "interface": "Vlan20",
+        "ip_address": "192.168.20.1",
+        "status": "down",
+        "proto": "down"
+    },
+    {
+        "interface": "GigabitEthernet0/0",
+        "ip_address": "10.10.20.66",
+        "status": "up",
+        "proto": "up"
+    },
+    {
+        "interface": "GigabitEthernet1/0/1",
+        "ip_address": "192.168.10.1",
+        "status": "up",
+        "proto": "up"
+    },
+    {
+        "interface": "GigabitEthernet1/0/2",
+        "ip_address": "unassigned",
+        "status": "up",
+        "proto": "up"
+    },
+    {
+        "interface": "GigabitEthernet1/0/3",
+        "ip_address": "unassigned",
+        "status": "administratively down",
+        "proto": "down"
+    },
+    {
+        "interface": "GigabitEthernet1/0/4",
+        "ip_address": "unassigned",
+        "status": "administratively down",
+        "proto": "down"
+    },
+    {
+        "interface": "GigabitEthernet1/0/5",
+        "ip_address": "unassigned",
+        "status": "administratively down",
+        "proto": "down"
+    },
+    {
+        "interface": "GigabitEthernet1/0/6",
+        "ip_address": "unassigned",
+        "status": "administratively down",
+        "proto": "down"
+    },
+    {
+        "interface": "GigabitEthernet1/0/7",
+        "ip_address": "unassigned",
+        "status": "up",
+        "proto": "up"
+    },
+    {
+        "interface": "GigabitEthernet1/0/8",
+        "ip_address": "unassigned",
+        "status": "administratively down",
+        "proto": "down"
+    },
+    {
+        "interface": "Loopback10",
+        "ip_address": "10.1.1.1",
+        "status": "up",
+        "proto": "up"
+    },
+    {
+        "interface": "Loopback11",
+        "ip_address": "unassigned",
+        "status": "up",
+        "proto": "up"
+    },
+    {
+        "interface": "Loopback38",
+        "ip_address": "unassigned",
+        "status": "up",
+        "proto": "up"
+    },
+    {
+        "interface": "Loopback381",
+        "ip_address": "10.38.1.1",
+        "status": "up",
+        "proto": "up"
+    },
+    {
+        "interface": "Loopback900",
+        "ip_address": "10.90.1.1",
+        "status": "up",
+        "proto": "up"
+    },
+    {
+        "interface": "Loopback2611",
+        "ip_address": "10.26.11.1",
+        "status": "up",
+        "proto": "up"
+    },
+    {
+        "interface": "Loopback2613",
+        "ip_address": "10.26.13.1",
+        "status": "up",
+        "proto": "up"
+    }
+]

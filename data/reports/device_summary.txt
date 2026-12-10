@@ -1,0 +1,37 @@
+==================================================
+CISCO DEVICE SUMMARY REPORT
+==================================================
+Hostname: CAT9k_AO
+Model: C9KV-UADP-8P
+IOS Version: 17.15.1
+Uptime: 1 day, 3 hours, 19 minutes
+
+INTERFACE SUMMARY
+--------------------------------------------------
+Total Interfaces: 19
+Interfaces Up: 13
+Interfaces Down: 1
+Administratively Down: 5
+
+INTERFACE DETAILS
+--------------------------------------------------
+Vlan1 | IP: unassigned | Status: up | Protocol: up
+Vlan10 | IP: 192.168.42.1 | Status: up | Protocol: up
+Vlan20 | IP: 192.168.20.1 | Status: down | Protocol: down
+GigabitEthernet0/0 | IP: 10.10.20.66 | Status: up | Protocol: up
+GigabitEthernet1/0/1 | IP: 192.168.10.1 | Status: up | Protocol: up
+GigabitEthernet1/0/2 | IP: unassigned | Status: up | Protocol: up
+GigabitEthernet1/0/3 | IP: unassigned | Status: administratively down | Protocol: down
+GigabitEthernet1/0/4 | IP: unassigned | Status: administratively down | Protocol: down
+GigabitEthernet1/0/5 | IP: unassigned | Status: administratively down | Protocol: down
+GigabitEthernet1/0/6 | IP: unassigned | Status: administratively down | Protocol: down
+GigabitEthernet1/0/7 | IP: unassigned | Status: up | Protocol: up
+GigabitEthernet1/0/8 | IP: unassigned | Status: administratively down | Protocol: down
+Loopback10 | IP: 10.1.1.1 | Status: up | Protocol: up
+Loopback11 | IP: unassigned | Status: up | Protocol: up
+Loopback38 | IP: unassigned | Status: up | Protocol: up
+Loopback381 | IP: 10.38.1.1 | Status: up | Protocol: up
+Loopback900 | IP: 10.90.1.1 | Status: up | Protocol: up
+Loopback2611 | IP: 10.26.11.1 | Status: up | Protocol: up
+Loopback2613 | IP: 10.26.13.1 | Status: up | Protocol: up
+==================================================
